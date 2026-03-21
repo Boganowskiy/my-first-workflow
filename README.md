@@ -1,2 +1,2 @@
 # my-first-workflow
-Test actions
+[![show-directory](https://github.com/Boganowskiy/my-first-workflow/actions/workflows/workflow.yml/badge.svg)](https://github.com/Boganowskiy/my-first-workflow/actions/workflows/workflow.yml)
